@@ -18,7 +18,7 @@
 
 ## Who I am
 
-I'm a CS undergrad doing a dual degree: **BSc (Hons) CS & Data Analytics at IIT Patna** and **CS & AI at PW Institute of Innovation, Bengaluru** (class of '28).
+I'm a CS undergrad doing a dual degree: **CS & Data Analytics at IIT Patna** and **CS & AI at PW Institute of Innovation, Bengaluru** (class of '28).
 
 I build things before anyone asks me to. These days that means AI products running on the edge, tools for real clients, and a lot of shipping.
 
