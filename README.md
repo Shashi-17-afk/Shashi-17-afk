@@ -25,7 +25,7 @@ I build things before anyone asks me to. These days that means AI products runni
 - 🛡️ **Engineering** at [Touchstone](https://thetouchstone.ai). Touchstone is a neutral verifier for AI agent work: it runs checks in a sealed sandbox and signs pass/fail verdicts, with USDC escrow on Base. I build the platform's integration safeguards.
 - 💼 **Full Stack Engineer Intern** at [Ulica.in](https://ulica.in) (Aug 2026 – present)
 - 🚀 **Co-Founder** of [GoAutomate](https://goautomate.studio), an automation studio that builds AI workflows and tools for businesses
-- 📍 Bengaluru
+- 📍 Bengaluru, Hyderabad
 
 📫 shashishanthan2706@gmail.com
 
