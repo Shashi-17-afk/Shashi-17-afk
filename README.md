@@ -2,7 +2,7 @@
 
 # Shashi Venepally
 
-**AI Engineer & Fukk Stack Dev*
+**AI Engineer & Fukk Stack Dev**
 
 *I build things that work, and I ship them fast.*
 
